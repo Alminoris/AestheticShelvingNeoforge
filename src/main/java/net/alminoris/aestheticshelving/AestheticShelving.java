@@ -46,12 +46,10 @@ public class AestheticShelving
 
     private void addCreative(BuildCreativeModeTabContentsEvent event)
     {
-
     }
 
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event)
     {
-
     }
 }
